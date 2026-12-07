@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prix Photo: artistas premiados | Aliança Francesa Rio de Janeiro</title>
+  <meta name="description" content="Os artistas premiados no Prix Photo da Aliança Francesa Rio de Janeiro e as séries que apresentaram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#inicio"><img id="logo" alt="Aliança Francesa" hidden><span>Prix Photo</span></a>
+    <nav id="anos" aria-label="Edições"></nav>
+  </header>
+
+  <main id="inicio">
+    <section class="abertura">
+      <h1 id="titulo">Prix Photo</h1>
+      <p id="chamada"></p>
+      <div id="indice" class="indice"></div>
+    </section>
+    <div id="edicoes"></div>
+    <noscript><p class="aviso">Ative o JavaScript para ver os artistas premiados.</p></noscript>
+  </main>
+
+  <footer><img id="rodape" alt="" hidden></footer>
+
+  <dialog id="visor" aria-label="Foto ampliada">
+    <button class="fechar" type="button">Fechar</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="passos">
+      <button class="anterior" type="button">Anterior</button>
+      <button class="proxima" type="button">Próxima</button>
+    </div>
+  </dialog>
+
+  <script src="dados/edicoes.js"></script>
+  <script src="dados/fotos.js"></script>
+  <script src="js/pagina.js"></script>
+</body>
+</html>

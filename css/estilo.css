@@ -1,0 +1,82 @@
+/* Cores e fontes da página: troque aqui */
+:root{
+  --fundo:#e9ecee;      /* névoa fria: não altera a leitura das fotos */
+  --papel:#f6f7f7;
+  --tinta:#1f2b3d;      /* azul de cianotipia no lugar do preto */
+  --suave:#56627a;
+  --linha:#cdd3da;
+  --cor:#2d5a87;        /* cada edição define a sua em dados/edicoes.js */
+  --titulo:'Bricolage Grotesque',system-ui,sans-serif;
+  --texto:'Newsreader',Georgia,serif;
+  --margem:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--tinta);font-family:var(--texto);font-size:18px;line-height:1.65}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--cor);outline-offset:3px}
+
+.topo{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:12px var(--margem);background:var(--papel);font-family:var(--titulo)}
+.marca{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:600}
+.marca img{height:36px;width:auto;mix-blend-mode:multiply}
+.topo nav{display:flex;gap:22px}
+.topo nav a{text-decoration:none;font-size:16px;border-bottom:2px solid transparent}
+.topo nav a:hover{border-color:currentColor}
+
+.abertura{padding:clamp(56px,10vw,128px) var(--margem) clamp(48px,8vw,96px)}
+.abertura h1{font-family:var(--titulo);font-weight:600;font-size:clamp(56px,13vw,176px);line-height:.92;letter-spacing:-.035em}
+.abertura>p{max-width:32ch;font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin-top:24px;color:var(--suave)}
+.indice{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:40px;margin-top:clamp(48px,7vw,88px)}
+.indice h2{font-family:var(--titulo);font-size:22px;font-weight:600;color:var(--cor);padding-bottom:10px;border-bottom:3px solid var(--cor)}
+.indice ul{list-style:none}
+.indice a{display:block;padding:9px 0;border-bottom:1px solid var(--linha);text-decoration:none;font-size:19px}
+.indice a:hover{color:var(--cor)}
+
+.edicao{scroll-margin-top:64px}
+.edicao>header{background:var(--cor);color:var(--papel);padding:28px var(--margem);display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;font-family:var(--titulo)}
+.edicao>header h2{font-size:clamp(40px,7vw,88px);line-height:1;font-weight:600;letter-spacing:-.02em}
+.edicao>header p{font-size:18px}
+
+.artista{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2.6fr);gap:clamp(24px,4vw,64px);padding:clamp(48px,7vw,96px) var(--margem);scroll-margin-top:64px}
+.artista+.artista{border-top:1px solid var(--linha)}
+.ficha{align-self:start;position:sticky;top:92px}
+.ficha h3{font-family:var(--titulo);font-weight:600;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.015em}
+.colocacao{font-family:var(--titulo);font-size:16px;color:var(--cor);margin-top:14px}
+.serie{font-style:italic;font-size:22px;line-height:1.35;margin-top:6px}
+.subtitulo{font-size:16px;color:var(--suave);margin-top:10px;line-height:1.5}
+
+.galeria{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.galeria::after{content:"";flex:1000000 1 0}
+.galeria button{flex:1 1 260px;border:0;background:var(--linha);padding:0;cursor:zoom-in;overflow:hidden}
+.galeria img{display:block;width:100%;height:auto}
+.espera{background:var(--papel);color:var(--suave);padding:56px 24px;text-align:center;margin-bottom:36px}
+
+.texto{max-width:64ch}
+.texto p{margin-bottom:1em}
+.texto .citacao{font-style:italic;white-space:pre-line;padding-left:20px;border-left:3px solid var(--cor)}
+.texto.recolhido{max-height:13em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.mais{font-family:var(--titulo)!important;font-size:16px;background:none;border:1px solid var(--tinta);border-radius:40px;padding:9px 22px;margin-top:12px}
+.mais:hover{background:var(--tinta);color:var(--papel)}
+
+footer{background:var(--papel);padding:32px var(--margem);min-height:40px}
+footer img{display:block;max-width:min(940px,100%);height:auto;margin:0 auto;mix-blend-mode:multiply}
+.aviso{padding:40px var(--margem)}
+
+dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;background:#141c29;color:var(--papel);padding:16px;font-family:var(--titulo)}
+dialog[open]{display:flex;flex-direction:column;gap:12px}
+dialog figure{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+dialog figure img{max-width:100%;max-height:calc(100% - 36px);object-fit:contain;min-height:0}
+dialog figcaption{font-size:15px;text-align:center}
+dialog button{background:none;border:1px solid #66738a;border-radius:40px;padding:8px 20px;font-size:15px}
+.fechar{align-self:flex-end}
+.passos{display:flex;justify-content:center;gap:12px}
+.passos[hidden]{display:none}
+
+@media(max-width:760px){
+  body{font-size:17px}
+  .artista{grid-template-columns:minmax(0,1fr)}
+  .ficha{position:static}
+  .galeria button{flex-basis:100%!important;max-width:100%!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

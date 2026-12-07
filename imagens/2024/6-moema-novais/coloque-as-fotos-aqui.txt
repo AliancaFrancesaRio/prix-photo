@@ -1,0 +1,3 @@
+Fotos de Moema Novais (6º lugar, 2024).
+Formatos: .jpg .jpeg .png .webp
+A ordem na página segue o nome do arquivo (01, 02, 03...).
